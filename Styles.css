@@ -1,0 +1,100 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Menú principal con los dos cuadros */
+.menu-container {
+    display: flex;
+    gap: 30px;
+}
+
+.btn-menu {
+    width: 220px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    font-family: Georgia, serif;
+}
+
+.btn-ej1 {
+    background-color: #b000b5;
+}
+
+.btn-ej2 {
+    background-color: #8bc31a;
+}
+
+/* Tarjeta de los formularios */
+.form-card {
+    background-color: #ffffff;
+    width: 550px;
+    padding: 35px 40px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-card h1 {
+    text-align: center;
+    color: #222;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.form-group label {
+    display: block;
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.btn-submit-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-submit {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 26px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #0069d9;
+}
+
+.resultados {
+    margin-top: 22px;
+    font-size: 16px;
+    color: #222;
+    line-height: 1.8;
+}
